@@ -1,0 +1,20 @@
+{
+  "name": "ai-marketing-toolkit",
+  "interface": {
+    "displayName": "AI Marketing Toolkit"
+  },
+  "plugins": [
+    {
+      "name": "keyword-strategy-assistant",
+      "source": {
+        "source": "local",
+        "path": "./packages/keyword-strategy-assistant/source"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

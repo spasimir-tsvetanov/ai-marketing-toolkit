@@ -1,0 +1,14 @@
+{
+  "name": "ai-marketing-toolkit",
+  "owner": {
+    "name": "Spasimir Tsvetanov, PhD"
+  },
+  "plugins": [
+    {
+      "name": "keyword-strategy-assistant",
+      "source": "./packages/keyword-strategy-assistant/source",
+      "description": "Keyword research, PPC structure, negatives, SEO mapping, localization and Editor preview.",
+      "version": "2.0.0"
+    }
+  ]
+}

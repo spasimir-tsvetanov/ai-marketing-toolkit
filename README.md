@@ -17,6 +17,10 @@ This repository is designed to add future assistants independently. No other cus
 - `tests/`: registry integrity and actual MCP stdio protocol tests.
 - `docs/`: contributor and deployment notes.
 
+## Install and automatically sync skills from GitHub
+
+[Marketplace setup (English and Bulgarian)](docs/MARKETPLACE_SETUP.md). Import this repository from GitHub into a compatible plugin marketplace; this installs source-managed plugins and does not require separate hosting. For Claude Code, use `/plugin marketplace add spasimir-tsvetanov/ai-marketing-toolkit` and enable auto-update. The optional MCP catalogue is separate.
+
 ## Distribution
 Download the classroom files from the package page. Use the no-install kit in any AI chat. Installation options depend on account and platform. The remote MCP server requires separate hosting; local MCP is supported. No license terms have been selected by the owner.
 
