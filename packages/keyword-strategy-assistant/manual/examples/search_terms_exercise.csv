@@ -1,0 +1,7 @@
+term_id,search_term,matched_keyword,campaign,ad_group,match_type,period,impressions,clicks,cost,conversions,value,currency
+ST1,buy mesh office chair,mesh office chair,DEMO Search GB,Mesh,Phrase,2026-11 synthetic,1000,60,48,3,240,GBP
+ST2,office chair repair jobs,office chair,DEMO Search GB,Ergonomic,Broad,2026-11 synthetic,300,18,14,0,0,GBP
+ST3,ergonomic desk chair,ergonomic office chair,DEMO Search GB,Ergonomic,Phrase,2026-11 synthetic,900,42,50,1,80,GBP
+ST4,used ergonomic chair,ergonomic office chair,DEMO Search GB,Ergonomic,Broad,2026-11 synthetic,250,10,8,0,0,GBP
+ST5,how to adjust office chair,office chair,DEMO Search GB,Ergonomic,Broad,2026-11 synthetic,100,2,2,0,0,GBP
+ST6,mesh office chair delivery,mesh office chair,DEMO Search GB,Mesh,Phrase,2026-11 synthetic,40,0,0,0,0,GBP

@@ -1,0 +1,3 @@
+﻿source_id,source_type,file_or_url,observed_date,market,language,period,device,metric_type,currency,limitations
+S01,Synthetic,master.csv,,GB,en,,,None,,Illustrative queries only; no real metrics
+S02,Official documentation,https://support.google.com/google-ads/editor/answer/56501,2026-12-18,,en,,,Editor schema,,Verify account export

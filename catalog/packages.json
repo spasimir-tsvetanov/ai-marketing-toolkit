@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "packages": [
+    {
+      "id": "keyword-strategy-assistant",
+      "name": "Keyword Strategy Assistant",
+      "version": "2.0.0",
+      "status": "published",
+      "description": "Keyword research, PPC structure, negatives, SEO mapping, localization and Editor preview.",
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "manual"
+      ],
+      "documents": [
+        {
+          "id": "skill",
+          "title": "Skill instructions",
+          "path": "packages/keyword-strategy-assistant/source/skills/keyword-strategy-assistant/SKILL.md",
+          "sha256": "32fea626620115f8fb9666dd82dd1e3bb30c58aaf96d0363622d0297101eb912",
+          "bytes": 6075
+        },
+        {
+          "id": "prompts-en",
+          "title": "No-install prompts EN",
+          "path": "packages/keyword-strategy-assistant/manual/PROMPTS_EN.md",
+          "sha256": "c994750d11a29296c9914d000169f65ba22927d5352f83fa3822f0119541dc4f",
+          "bytes": 8090
+        },
+        {
+          "id": "prompts-bg",
+          "title": "No-install prompts BG",
+          "path": "packages/keyword-strategy-assistant/manual/PROMPTS_BG.md",
+          "sha256": "9fe789b06bcd3bf00506dcbb6f965298bc517d50aec31b7fab04dae44102f5e2",
+          "bytes": 11730
+        },
+        {
+          "id": "rubric",
+          "title": "Grading rubric",
+          "path": "packages/keyword-strategy-assistant/manual/RUBRIC.md",
+          "sha256": "d5b8ce6952c568a1fc9549563e690caaf055137f4345b9e77d32171efb87bd40",
+          "bytes": 1721
+        },
+        {
+          "id": "brief",
+          "title": "Fictional classroom brief",
+          "path": "packages/keyword-strategy-assistant/manual/examples/brief.md",
+          "sha256": "85a90a91881cfe7f89c1bb6501722022511b308e3e2128385fa1d3ab4e4ff6c0",
+          "bytes": 712
+        },
+        {
+          "id": "01-data-contract",
+          "title": "01-data-contract",
+          "path": "packages/keyword-strategy-assistant/source/skills/keyword-strategy-assistant/references/01-data-contract.md",
+          "sha256": "01605b117c333f3e8baddd71661e5547b986a1e2447849af876dedb7724d0fe3",
+          "bytes": 3408
+        },
+        {
+          "id": "02-ppc",
+          "title": "02-ppc",
+          "path": "packages/keyword-strategy-assistant/source/skills/keyword-strategy-assistant/references/02-ppc.md",
+          "sha256": "09f96b0fc219f8aa3b1d4fd60c41778d0e6f84d945a0ba6ca21bfa869a03265e",
+          "bytes": 3328
+        },
+        {
+          "id": "03-seo-localization",
+          "title": "03-seo-localization",
+          "path": "packages/keyword-strategy-assistant/source/skills/keyword-strategy-assistant/references/03-seo-localization.md",
+          "sha256": "a05dc41acbca5a06c37c1a7e4cb707666a896dfd48dec6b539928e7e15841337",
+          "bytes": 1938
+        },
+        {
+          "id": "04-editor-qa",
+          "title": "04-editor-qa",
+          "path": "packages/keyword-strategy-assistant/source/skills/keyword-strategy-assistant/references/04-editor-qa.md",
+          "sha256": "c5e115a7eeb335ab6877ddc40df2a53c6084bcb2ba8b6d42f7765be981252666",
+          "bytes": 2317
+        }
+      ],
+      "artifacts": [
+        {
+          "id": "keyword_strategy_assistant_claude_skill_2.0.0",
+          "title": "Keyword_Strategy_Assistant_Claude_Skill_2.0.0.zip",
+          "path": "packages/keyword-strategy-assistant/downloads/Keyword_Strategy_Assistant_Claude_Skill_2.0.0.zip",
+          "sha256": "3e57ebb2d0fd4a65c26f0cc61abb76dcfff91b31f49af51cacfb1edc54282e65",
+          "bytes": 38952
+        },
+        {
+          "id": "keyword_strategy_assistant_education_plugin_2.0.0",
+          "title": "Keyword_Strategy_Assistant_Education_Plugin_2.0.0.zip",
+          "path": "packages/keyword-strategy-assistant/downloads/Keyword_Strategy_Assistant_Education_Plugin_2.0.0.zip",
+          "sha256": "d37f339955dbcef9db714dca8f96f8667eeac39473c9e87c36b49ecb9c7a28a1",
+          "bytes": 41571
+        },
+        {
+          "id": "keyword_strategy_assistant_education_skill_2.0.0",
+          "title": "Keyword_Strategy_Assistant_Education_Skill_2.0.0.zip",
+          "path": "packages/keyword-strategy-assistant/downloads/Keyword_Strategy_Assistant_Education_Skill_2.0.0.zip",
+          "sha256": "b293ddc6faea43cb9de2e449914b7f864edeb31427b371c58acada39bebece09",
+          "bytes": 37332
+        },
+        {
+          "id": "keyword_strategy_assistant_gemini_skill_2.0.0",
+          "title": "Keyword_Strategy_Assistant_Gemini_Skill_2.0.0.zip",
+          "path": "packages/keyword-strategy-assistant/downloads/Keyword_Strategy_Assistant_Gemini_Skill_2.0.0.zip",
+          "sha256": "3e57ebb2d0fd4a65c26f0cc61abb76dcfff91b31f49af51cacfb1edc54282e65",
+          "bytes": 38952
+        },
+        {
+          "id": "keyword_strategy_assistant_github_ready_2.0.0",
+          "title": "Keyword_Strategy_Assistant_GitHub_Ready_2.0.0.zip",
+          "path": "packages/keyword-strategy-assistant/downloads/Keyword_Strategy_Assistant_GitHub_Ready_2.0.0.zip",
+          "sha256": "8e8815093b6f9ac5347b9d909b3df284950be9d6a896562d7bc9f26fb9fa4d69",
+          "bytes": 42027
+        },
+        {
+          "id": "keyword_strategy_assistant_installation_guide_bg_2.0.0",
+          "title": "Keyword_Strategy_Assistant_Installation_Guide_BG_2.0.0.html",
+          "path": "packages/keyword-strategy-assistant/downloads/Keyword_Strategy_Assistant_Installation_Guide_BG_2.0.0.html",
+          "sha256": "bbc65a190298fe0cdd6c9bd11e5e35faa5ee603486dfa5d143d4d8aeb22f8d3d",
+          "bytes": 517657
+        },
+        {
+          "id": "keyword_strategy_assistant_installation_guide_en_2.0.0",
+          "title": "Keyword_Strategy_Assistant_Installation_Guide_EN_2.0.0.html",
+          "path": "packages/keyword-strategy-assistant/downloads/Keyword_Strategy_Assistant_Installation_Guide_EN_2.0.0.html",
+          "sha256": "61b88fe9477b060ce45c4d366cb9d5ad80c87ed5977e943b0fac291bd13e7617",
+          "bytes": 514327
+        },
+        {
+          "id": "keyword_strategy_assistant_no_install_classroom_kit_2.0.0",
+          "title": "Keyword_Strategy_Assistant_No_Install_Classroom_Kit_2.0.0.zip",
+          "path": "packages/keyword-strategy-assistant/downloads/Keyword_Strategy_Assistant_No_Install_Classroom_Kit_2.0.0.zip",
+          "sha256": "c790d4956bd46c4e53503347a5d6a7055c2d2b517d5d52c1e5d5d5334db9d34e",
+          "bytes": 32138
+        }
+      ]
+    }
+  ]
+}

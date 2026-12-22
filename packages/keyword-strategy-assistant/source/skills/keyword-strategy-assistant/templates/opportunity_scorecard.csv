@@ -1,0 +1,7 @@
+﻿row_id,keyword,relevance,intent_fit,lp_fit,business_value,score,priority,rationale
+DEMO-01,ergonomic office chair,5,4,5,4,91,P1,RELEVANT
+DEMO-02,buy mesh office chair,5,5,5,4,96,P1,RELEVANT
+DEMO-03,office chair assembly instructions,2,1,1,1,27,,WRONG_INTENT
+DEMO-04,office chair repair jobs,0,0,0,0,0,,WRONG_PRODUCT
+DEMO-05,used office chair,2,3,1,1,37,,AMBIGUOUS
+DEMO-06, ergonomic office chair ,5,4,5,4,91,,DUPLICATE

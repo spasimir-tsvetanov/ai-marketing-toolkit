@@ -1,0 +1,4 @@
+﻿check,result,note
+Example only,Review,Replace DEMO names; no production upload
+Metrics provenance,Pass,Unknown metrics blank
+Account reconciliation,Review,Obtain current real account export

@@ -1,0 +1,11 @@
+{
+  "input_positive_rows": 6,
+  "unapproved_skipped": 4,
+  "negative_unapproved_skipped": 2,
+  "candidate_positives": 2,
+  "candidate_negatives": 1,
+  "blockers": 0,
+  "account_keyword_export_checked": true,
+  "status": "CANDIDATE_PREVIEW",
+  "limitations": "Lexical conflict check only; confirm negative scopes and full existing negatives, account settings and destination in Editor. No live import or post."
+}

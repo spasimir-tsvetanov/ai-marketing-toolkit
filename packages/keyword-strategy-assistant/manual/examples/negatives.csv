@@ -1,0 +1,4 @@
+﻿negative_id,keyword,scope,campaign,ad_group,match_type,approved,reason
+N01,repair jobs,Campaign,DEMO Search GB,,Negative phrase,Yes,Fictional seller does not offer employment
+N02,used,Campaign,DEMO Search GB,,Negative broad,No,Verify whether refurbished inventory exists
+N03,assembly instructions,Ad Group,DEMO Search GB,Mesh,Negative phrase,No,Review value of post-sale search

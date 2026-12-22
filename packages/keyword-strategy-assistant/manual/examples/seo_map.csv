@@ -1,0 +1,3 @@
+﻿cluster_id,row_id,keyword,keyword_role,intent,page_type,existing_url,preferred_url,action,serp_evidence,priority
+C01,DEMO-01,ergonomic office chair,Primary,Commercial,Category,,,Review,Hypothesis,P1
+C02,DEMO-03,office chair assembly instructions,Long-tail,Informational,Guide,,,Review,Hypothesis,P2

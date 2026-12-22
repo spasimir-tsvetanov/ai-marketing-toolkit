@@ -1,0 +1,4 @@
+﻿row_id,keyword,disposition,reason,next_action
+DEMO-04,office chair repair jobs,Reject,WRONG_PRODUCT,Retain audit trail
+DEMO-05,used office chair,Review,AMBIGUOUS,Review offer
+DEMO-06, ergonomic office chair ,Duplicate,DUPLICATE,Retain audit trail

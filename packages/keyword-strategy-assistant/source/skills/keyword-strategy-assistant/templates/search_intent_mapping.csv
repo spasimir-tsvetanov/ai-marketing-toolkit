@@ -1,0 +1,3 @@
+﻿row_id,keyword,intent,funnel,query_modifier,best_format,cta_intent,evidence,confidence
+DEMO-01,ergonomic office chair,Commercial,MOF,ergonomic,Category,Compare options,Hypothesis,Low
+DEMO-02,buy mesh office chair,Transactional,BOF,buy,Category,Purchase,Hypothesis,Low
